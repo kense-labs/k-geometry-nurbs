@@ -1,7 +1,7 @@
 namespace geometry_nurbs;
 
 import std;
-import .internal.core;
+import .internal.geometry_nurbs_core;
 
 struct NurbsSample {
     ok: bool = false,
@@ -23,7 +23,7 @@ fn sample_surface(x0: i64, y0: i64, x1: i64, y1: i64, x2: i64, y2: i64, w0: i64,
     if w0 <= 0 || w1 <= 0 || w2 <= 0 {
         return NurbsSample { ok: false, rc: 2, .. };
     }
-    let sx = core::quad_rational_e3(x0, x1, x2, w0, w1, w2, t_e3);
-    let sy = core::quad_rational_e3(y0, y1, y2, w0, w1, w2, t_e3);
+    let sx = geometry_nurbs_core::quad_rational_e3(x0, x1, x2, w0, w1, w2, t_e3);
+    let sy = geometry_nurbs_core::quad_rational_e3(y0, y1, y2, w0, w1, w2, t_e3);
     return NurbsSample { ok: true, rc: 0, x: sx, y: sy };
 }

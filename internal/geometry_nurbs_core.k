@@ -1,4 +1,4 @@
-namespace core;
+namespace geometry_nurbs_core;
 
 import std;
 
