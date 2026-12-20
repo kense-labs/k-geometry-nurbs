@@ -1,6 +1,6 @@
 # k-geometry-nurbs
 
-K1826 · 有理样条曲面 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1826 · 有理样条曲面 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 有理二次 NURBS 样条曲面/曲线定点采样，严格校验权重 w>0 与参数 u,v∈[0,1000]，满足凸包性与端点插值不变量。
 
@@ -11,7 +11,7 @@ K1826 · 有理样条曲面 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import geometry_nurbs;`：
 
 ```sh
-k add kense-labs/k-geometry-nurbs --version "^0.1.0"
+k add kense-labs/k-geometry-nurbs --version "^0.1.1"
 k lock
 k audit
 ```
