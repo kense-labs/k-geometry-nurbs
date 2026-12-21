@@ -10,13 +10,13 @@ struct NurbsSample {
     y:  i64  = 0,
 }
 
-fn nurbs_diagnostic(rc: i64) -> const u8[:] {
+inline fn nurbs_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "parameter_out_of_unit_domain"; }
     return "non_positive_nurbs_weight";
 }
 
-fn sample_surface(x0: i64, y0: i64, x1: i64, y1: i64, x2: i64, y2: i64, w0: i64, w1: i64, w2: i64, t_e3: i64) -> NurbsSample {
+inline fn sample_surface(x0: i64, y0: i64, x1: i64, y1: i64, x2: i64, y2: i64, w0: i64, w1: i64, w2: i64, t_e3: i64) -> NurbsSample {
     if t_e3 < 0 || t_e3 > 1000 {
         return NurbsSample { ok: false, rc: 1, .. };
     }
